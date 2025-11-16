@@ -1,0 +1,12 @@
+{
+  "name": "comparador-pecas-pc",
+  "version": "1.0.0",
+  "description": "Junta o score de CPUs e GPUs do benchmark da PassMark com a lista de preços do Promotech.app.br",
+  "type": "module",
+  "dependencies": {
+    "leven": "^4.1.0",
+    "puppeteer": "^24.29.1"
+  },
+  "author": "icetbr",
+  "license": "MIT"
+}
